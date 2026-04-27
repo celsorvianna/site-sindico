@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Celso Ricardo Vianna | Síndico Profissional</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Montserrat', Arial, sans-serif;
+            background-color: #f5f7fa;
+            color: #333;
+        }
+
+        /* HEADER COM OVERLAY CORRIGIDO */
+        header {
+            position: relative;
+            background-image: url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1600&q=80');
+            background-size: cover;
+            background-position: center;
+            padding: 120px 20px;
+            text-align: center;
+            color: white;
+        }
+
+        /* Overlay escuro sem cobrir o site inteiro */
+        header::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.55);
+            z-index: 0;
+        }
+
+        /* Garante que o texto fique acima do overlay */
+        header h1,
+        header p,
+        .cta {
+            position: relative;
+            z-index: 1;
+        }
+
+        header h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 20px;
+            opacity: 0.95;
+        }
+
+        .cta {
+            margin-top: 25px;
+        }
+
+        .cta a {
+            background: #1e90ff;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 6px;
+            margin: 5px;
+            display: inline-block;
+            font-weight: bold;
+        }
+
+        /* SEÇÕES */
+        section {
+            padding: 60px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #0a2a43;
+            font-size: 32px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        /* GRID */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+
+        .card img {
+            width: 60px;
+            margin-bottom: 15px;
+        }
+
+        /* IMAGEM DA SEÇÃO SOBRE */
+        .photo-section img {
+            width: 100%;
+            border-radius: 12px;
+            margin-top: 20px;
+        }
+
+        /* CONTATO */
+        .contact a {
+            color: #1e90ff;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        /* RODAPÉ */
+        footer {
+            background: #0a2a43;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Gestão Condominial Profissional, Transparente e Orientada a Resultados</h1>
+    <p>Mais de 30 anos de experiência em gestão financeira e estratégica, com 8 anos de atuação prática como síndico em São Paulo.</p>
+
+    <div class="cta">
+        <a href="#contato">Solicitar Proposta</a>
+        <a href="#contato">Agendar Reunião</a>
+    </div>
+</header>
+
+<section id="sobre">
+    <h2>Sobre Mim</h2>
+
+    <p>
+        Sou <strong>Celso Ricardo Vianna</strong>, Síndico Profissional com sólida experiência em gestão administrativa, financeira, operacional e de pessoas. 
+        Atuo com foco em <strong>transparência, eficiência, segurança e governança</strong>, sempre orientado por dados e boas práticas do mercado condominial.
+    </p>
+
+    <p>
+        Com mais de <strong>30 anos de experiência corporativa</strong> em empresas como Vivo, Brascorp, Katar Ibope e Banco Mercantil do Brasil, desenvolvi competências essenciais para uma gestão moderna:
+        planejamento financeiro, business intelligence, governança, compliance, redução de custos e liderança.
+    </p>
+
+    <p>
+        Nos últimos <strong>8 anos</strong>, atuei como síndico em condomínio residencial, implementando melhorias estruturais, KPIs, processos de governança e comunicação transparente.
+    </p>
+
+    <div class="photo-section">
+        <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1200&q=80" alt="Gestão profissional">
+    </div>
+</section>
+
+<section id="servicos">
+    <h2>Serviços</h2>
+
+    <div class="grid">
+        <div class="card">
+            <img src="https://img.icons8.com/ios-filled/100/0a2a43/briefcase.png">
+            <h3>Gestão Administrativa e Jurídica</h3>
+            <p>Condução de assembleias, atas, compliance, gestão documental e relacionamento com administradoras.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://img.icons8.com/ios-filled/100/0a2a43/money.png">
+            <h3>Gestão Financeira Completa</h3>
+            <p>Planejamento orçamentário, controle de despesas, revisão de contratos, redução de custos e prestação de contas.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://img.icons8.com/ios-filled/100/0a2a43/maintenance.png">
+            <h3>Gestão Operacional e Manutenção</h3>
+            <p>Acompanhamento de obras, manutenção preventiva, normas de segurança e gestão de equipes terceirizadas.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://img.icons8.com/ios-filled/100/0a2a43/conference.png">
+            <h3>Gestão de Pessoas e Convivência</h3>
+            <p>Mediação de conflitos, comunicação não violenta, treinamento de equipes e comunicação clara com moradores.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://img.icons8.com/ios-filled/100/0a2a43/combo-chart.png">
+            <h3>Gestão Baseada em Dados</h3>
+            <p>KPIs, dashboards em Power BI, relatórios inteligentes e análises com apoio de IA.</p>
+        </div>
+    </div>
+</section>
+
+<section id="diferenciais">
+    <h2>Diferenciais</h2>
+
+    <div class="grid">
+        <div class="card">
+            <img src="https://img.icons8.com/ios-filled/100/0a2a43/security-checked.png">
+            <h3>Governança e Compliance</h3>
+            <p>Processos estruturados, transparência e segurança jurídica.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://img.icons8.com/ios-filled/100/0a2a43/leader.png">
+            <h3>Experiência Corporativa</h3>
+            <p>Mais de 30 anos em gestão financeira, estratégica e administrativa.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://img.icons8.com/ios-filled/100/0a2a43/low-price.png">
+            <h3>Redução de Custos</h3>
+            <p>Histórico comprovado de renegociação e otimização de despesas.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://img.icons8.com/ios-filled/100/0a2a43/handshake.png">
+            <h3>Gestão Humanizada</h3>
+            <p>Mediação de conflitos com técnicas de Comunicação Não Violenta.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contato">
+    <h2>Contato</h2>
+
+    <p class="contact" style="text-align:center;">
+        📞 <strong>WhatsApp:</strong> <a href="https://wa.me/5511941332641" target="_blank">(11) 94133-2641</a><br>
+        📧 <strong>E-mail:</strong> <a href="mailto:celsorvianna@outlook.com">celsorvianna@outlook.com</a><br>
+        🔗 <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/celsovianna" target="_blank">linkedin.com/in/celsovianna</a>
+    </p>
+</section>
+
+<footer>
+    © 2026 – Celso Ricardo Vianna – Síndico Profissional  
+    <br>Transparência • Governança • Segurança • Eficiência
+</footer>
+
+</body>
+</html>
